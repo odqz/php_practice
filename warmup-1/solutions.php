@@ -3,16 +3,56 @@ function sleepIn(bool $weekday, bool $vacation) {
     return !$weekday || $vacation;
 }
 
-// $sleepIn = sleepIn(false, false);
-// echo $sleepIn ? 'true' : 'false';
+// echo sleepIn(false, false) ? 'true' : 'false';
+
+function monkeyTrouble(bool $aSmile, bool $bSmile) {
+    return ($aSmile && $bSmile) || (!$aSmile && !$bSmile);
+}
+
+// echo monkeyTrouble(false, true) ? 'true' : 'false';
+
+function sumDouble(Int $a, Int $b) {
+    return $a == $b ? $a * 4 : $a + $b;
+}
+
+// echo sumDouble(3, 4);
+
+function diff21(Int $n) {
+    return $n > 21 ? ($n - 21) * 2 : 21 - $n;
+}
+
+// echo diff21(50);
+
+function parrotTrouble(bool $talking, Int $hour) {
+    return ($talking && $hour < 7) || ($talking && $hour > 20);
+}
+
+// echo parrotTrouble(false, 12) ? 'true' : 'false';
+
+function makes10(Int $a, Int $b) {
+    return $a == 10 || $b == 10 || $a + $b == 10;
+}
+
+// echo makes10(1, 9) ? 'true' : 'false';
+
+function nearHundred(Int $n) {
+    return ($n < 111 && $n > 89) || ($n < 211 && $n > 189);
+}
+
+// echo nearHundred(89) ? 'true' : 'false';
+
+function posNeg(Int $a, Int $b, bool $negative) {
+    return ($a < 0 && $b > 0 && !$negative) || ($a > 0 && $b < 0 && !$negative) || ($a < 0 && $b < 0 && $negative);
+}
+
+// echo posNeg(1, -1, false) ? 'true' : 'false';
 
 function front3(string $str) {
     $letters = substr($str, 0, 3);
     return "{$letters}{$letters}{$letters}";
 }
 
-// $front3 = front3('');
-// echo $front3;
+// echo front3('');
 
 function startOz(string $str) {
     $x = substr($str, 0, 2);
@@ -27,5 +67,4 @@ function startOz(string $str) {
     return $result;
 }
 
-// $startOz = startOz('oznic');
-// echo $startOz;
+// echo startOz('oznic');
