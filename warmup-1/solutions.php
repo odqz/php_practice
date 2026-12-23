@@ -47,6 +47,26 @@ function posNeg(Int $a, Int $b, bool $negative) {
 
 // echo posNeg(1, -1, false) ? 'true' : 'false';
 
+function notString(String $str) {
+    return "not {$str}";
+}
+
+// echo notString('bad');
+
+function missingChar(String $str, Int $n) {
+    $arr = str_split($str, 1);
+    $newArr = [];
+
+    for ($i=0; $i < sizeof($arr); $i++)
+        if ($i != $n)
+            array_push($newArr, $arr[$i]);
+    
+    
+    return join('', $newArr);
+}
+
+echo missingChar('kitten', 4);
+
 function front3(string $str) {
     $letters = substr($str, 0, 3);
     return "{$letters}{$letters}{$letters}";
