@@ -65,7 +65,23 @@ function missingChar(String $str, Int $n) {
     return join('', $newArr);
 }
 
-echo missingChar('kitten', 4);
+// echo missingChar('kitten', 4);
+
+function frontBack(String $str) {
+    $arr = str_split($str, 1);
+
+    if (sizeof($arr) == 0)
+        return '';
+
+    $f = $arr[0];
+
+    $arr[0] = $arr[sizeof($arr) - 1];
+    $arr[sizeof($arr) - 1] = $f;
+
+    return join('', $arr);
+}
+
+// echo frontBack('aavj');
 
 function front3(string $str) {
     $letters = substr($str, 0, 3);
@@ -73,6 +89,26 @@ function front3(string $str) {
 }
 
 // echo front3('');
+
+function backAround(String $str) {
+    $arr = str_split($str, 1);
+    $l = $arr[sizeof($arr) - 1];
+    $newArr = [];
+    
+    for ($i=-1; $i < sizeof($arr) + 1; $i++) { 
+        $i < 0 || $i > sizeof($arr) - 1 ? array_push($newArr, $l) : array_push($newArr, $arr[$i]);
+    }
+
+    return join('', $newArr);
+}
+
+// echo backAround('cat');
+
+function or35(Int $n) {
+    return $n % 5 == 0 || $n % 3 == 0;
+}
+
+// echo or35(18) ? 'true' : 'false';
 
 function startOz(string $str) {
     $x = substr($str, 0, 2);
