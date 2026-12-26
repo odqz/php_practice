@@ -91,15 +91,7 @@ function front3(string $str) {
 // echo front3('');
 
 function backAround(String $str) {
-    $arr = str_split($str, 1);
-    $l = $arr[sizeof($arr) - 1];
-    $newArr = [];
-    
-    for ($i=-1; $i < sizeof($arr) + 1; $i++) { 
-        $i < 0 || $i > sizeof($arr) - 1 ? array_push($newArr, $l) : array_push($newArr, $arr[$i]);
-    }
-
-    return join('', $newArr);
+    return $str == '' ? '' : str_pad($str, strlen($str) + 2, $str[strlen($str) - 1], STR_PAD_BOTH);
 }
 
 // echo backAround('cat');
@@ -109,6 +101,12 @@ function or35(Int $n) {
 }
 
 // echo or35(18) ? 'true' : 'false';
+
+function front22(String $str) {
+    return $str == '' ? '' : str_pad($str, strlen($str) + 4, "{$str[0]}{$str[1]}", STR_PAD_BOTH);
+}
+
+// echo front22('Ha');
 
 function startOz(string $str) {
     $x = substr($str, 0, 2);
