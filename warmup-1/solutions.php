@@ -108,6 +108,24 @@ function front22(String $str) {
 
 // echo front22('Ha');
 
+function startHi(String $str) {
+    return $str != '' && "{$str[0]}{$str[1]}" == 'hi';
+}
+
+// echo startHi('') ? 'true' : 'false';
+
+function icyHot(Int $temp1, Int $temp2) {
+    return ($temp1 < 0 && $temp2 > 100) || ($temp1 > 100 && $temp2 < 0);
+}
+
+// echo icyHot(120, 120) ? 'true' : 'false';
+
+function in1020(Int $a, Int $b) {
+    return ($a  > 9 && $a < 21) || ($b > 9 && $b < 21);
+}
+
+// echo in1020(9, 9) ? 'true' : 'false';
+
 function startOz(string $str) {
     $x = substr($str, 0, 2);
     $result = '';
