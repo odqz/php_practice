@@ -126,6 +126,24 @@ function in1020(Int $a, Int $b) {
 
 // echo in1020(9, 9) ? 'true' : 'false';
 
+function hasTeen(Int $a, Int $b, Int $c) {
+    return ($a > 12 && $a < 20) || ($b > 12 && $b < 20) || ($c > 12 && $c < 20);
+}
+
+// echo hasTeen(13, 20, 10) ? 'true' : 'false';
+
+function loneTeen(Int $a, Int $b) {
+    return ($a > 12 && $a < 20) xor ($b > 12 && $b < 20);
+}
+
+// echo loneTeen(13, 99) ? 'true' : 'false';
+
+function delDel(String $str) {
+    return "{$str[1]}{$str[2]}{$str[3]}" == 'DEL' ? str_ireplace('del', '', $str) : $str;
+}
+
+// echo delDel('adelbc');
+
 function startOz(string $str) {
     $x = substr($str, 0, 2);
     $result = '';
