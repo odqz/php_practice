@@ -144,6 +144,12 @@ function delDel(String $str) {
 
 // echo delDel('adelbc');
 
+function mixStart(String $str) {
+    return "{$str[1]}{$str[2]}" == 'ix';
+}
+
+// echo mixStart('mix snacks') ? 'true' : 'false';
+
 function startOz(string $str) {
     $x = substr($str, 0, 2);
     $result = '';
@@ -158,3 +164,26 @@ function startOz(string $str) {
 }
 
 // echo startOz('oznic');
+
+function intMax(Int $a, Int $b, Int $c) {
+    return max($a, $b, $c);
+}
+
+// echo intMax(1, 2, 3);
+
+function close10(Int $a, Int $b) {
+    if (abs(10 - $a) === abs(10 - $b))
+        return 0;
+    elseif (abs(10 - $a) < abs(10 - $b))
+        return $a;
+    else
+        return $b;
+}
+
+// echo close10(0, 20);
+
+function in3050(Int $a, Int $b) {
+    return ($a > 29 && $a < 41 && $b > 29 && $b < 41) || ($a > 39 && $a < 51 && $b > 39 && $b < 51);
+}
+
+echo in3050(40, 50) ? 'true' : 'false';
